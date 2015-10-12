@@ -1,4 +1,4 @@
-In main.cpp add:
+### Add to main.cpp
 ```
     #include <mobile/adctl/adctl.h>
     #include <QApplication>
@@ -10,7 +10,7 @@ In main.cpp add:
     QApplication::setApplicationVersion("1.1");
     qmlRegisterType<AdCtl>("ru.forsk.adctl", 1, 0, "AdCtl");
 ```
-In main.qml add:
+### Add to main.qml
 ```
     import ru.forsk.adctl 1.0
 

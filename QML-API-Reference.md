@@ -58,7 +58,7 @@
         }
     }
 ```
-For example, interact with AdCtl:
+### Example, interact with AdCtl
 ```
     Rectangle {
         id: root
@@ -68,3 +68,5 @@ For example, interact with AdCtl:
         Component.onCompleted: { adCtl.sendGaAppView("MainWindow"); }
     }
 ```
+
+### Method list

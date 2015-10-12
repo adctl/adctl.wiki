@@ -1,4 +1,4 @@
-# Add to main.cpp or your base class
+### Add to main.cpp or your base class
 ```
 #include <mobile/adctl/adctl.h>
 
@@ -13,4 +13,4 @@ adCtl->setAdMobBannerEnabled(true);
 adCtl->init();
 ```
 
-# Method list
+### Method list

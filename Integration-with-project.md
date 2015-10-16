@@ -20,7 +20,9 @@ Move your 'android' folder to $$PROJECT_ROOT/mobile/android (for example).
     }
 ```
 
-### Include in your AndroidMainifest.xml lines (as described at this https://github.com/yevgeniy-logachev/QtAdMob or https://raw.githubusercontent.com/yevgeniy-logachev/QtAdMob/master/AndroidManifest.png)
+### Include in your AndroidMainifest.xml some lines
+
+As described at this https://github.com/yevgeniy-logachev/QtAdMob or https://raw.githubusercontent.com/yevgeniy-logachev/QtAdMob/master/AndroidManifest.png)
 ```
 After 'application' tag:
 <!--This meta-data tag is required to use Google Play Services.-->

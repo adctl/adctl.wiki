@@ -46,3 +46,7 @@ Before < / manifest >:
         <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 ```
 That's all!
+
+By default all library features are disabled. You must enable features you want to use. Please reade more in:
+- C++ API Reference https://github.com/kafeg/adctl/wiki/C---API-Reference
+- Qt Quick / QML API Reference https://github.com/kafeg/adctl/wiki/QML-API-Reference

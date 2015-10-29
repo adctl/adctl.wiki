@@ -47,6 +47,7 @@ Before < / manifest >:
 ```
 That's all!
 
+### Howto using library
 By default all library features are disabled. You must enable features you want to use.
 Please read more in:
 - C++ API Reference https://github.com/kafeg/adctl/wiki/C---API-Reference

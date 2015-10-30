@@ -6,21 +6,21 @@ adMobBannerEnabled | Read/Write | AdMob Banner enabled/disabled init switcher
 adMobIinterstitialEnabled | Read/Write | AdMob Interstitial enabled/disabled init switcher
 startAdBannerEnabled | Read/Write | StartAd.mobi enabled/disabled init switcher
 gAnalyticsEnabled | Read/Write | StartAd.mobi enabled/disabled init switcher
-adMobBannerHeight | Read/Write | Init height of AdMob banner
-adMobBannerWidth | Read/Write | Init width of AdMob banner
-startAdBannerHeight | Read/Write | Init height of StartAd.mobi banner
-startAdBannerWidth | Read/Write |  Init width of StartAd.mobi banner
+adMobBannerHeight | Read | Init height of AdMob banner
+adMobBannerWidth | Read | Init width of AdMob banner
+startAdBannerHeight | Read | Init height of StartAd.mobi banner
+startAdBannerWidth | Read |  Init width of StartAd.mobi banner
 adMobBannerPosition | Read/Write | Init position of AdMob  banner
 startAdBannerPosition | Read/Write | Init position of StartAd.mobi banner
 startAdBannerSize | Read/Write | Init size of StartAd.mobi banner
-adMobBannerRealX | Read| Real native position of AdMob banner - X axis
-AdMobBannerRealY | Read| Real native position of AdMob banner - Y axis
-startAdBannerRealX | Read| Real native position of StartAd.mobi banner - Y axis
-startAdBannerRealY | Read| Real native position of StartAd.mobi banner - Y axis
-adMobId | Read/Write | Id for AdMob banner and AdMob interstitial from your AdMob account
-startAdId | Read/Write | Id for StartAD.mobi banner from your account
-gAnalyticsId | Read/Write | Id for Google Analytics from your account
-gpgsSignedIn | Read/Write | This property is NOTIFY you when user logged in or not
+adMobBannerRealX | Read | Real native position of AdMob banner - X axis
+AdMobBannerRealY | Read | Real native position of AdMob banner - Y axis
+startAdBannerRealX | Read | Real native position of StartAd.mobi banner - Y axis
+startAdBannerRealY | Read | Real native position of StartAd.mobi banner - Y axis
+adMobId | Write | Id for AdMob banner and AdMob interstitial from your AdMob account
+startAdId | Write | Id for StartAD.mobi banner from your account
+gAnalyticsId | Write | Id for Google Analytics from your account
+gpgsSignedIn | Read | This property is NOTIFY you when user logged in or not
 
 You may use this properties from C++ or QML code. Also you may use methods from adctl.h for get or set property values.
 
@@ -44,3 +44,17 @@ submitScoreGPGS(QString leaderBoardId, int score) | Send score to selected leade
 unlockAchievementGPGS(QString achievementId) | Unlock game achievement in Google Play Game Services
 showLeaderboardGPGS() | Show Google Play Game Services Leader board
 showAchievementsGPGS() | Show Google Play Game Services Achevements
+
+All methods is public slots and available from C++ and QML code
+
+### Signals
+
+Signal name | Desctiprion
+------------|------------
+adMobBannerShowed() | Emit when AdMob banner initialized and showed
+startAdBannerShowed() | Emit when StartAD.mobi banner initialized and showed
+adMobBannerHeightChanged(int height) | Emit when AdMob banner height changed
+adMobBannerWidthChanged(int width) | Emit when AdMob banner width changed
+startAdBannerHeightChanged(int height) | Emit when StartAD.mobi banner height changed
+startAdBannerWidthChanged(int width) | Emit when StartAD.mobi banner width changed
+gpgsSignedInChanged(bool gpgsSignedIn) | Emit when Google Play SignIn (Logged in) status changed

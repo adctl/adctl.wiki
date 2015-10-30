@@ -50,5 +50,5 @@ That's all!
 ### Howto using library
 By default all library features are disabled. You must enable features you want to use.
 Please read more in:
-- C++ API Reference https://github.com/kafeg/adctl/wiki/C---API-Reference
-- Qt Quick / QML API Reference https://github.com/kafeg/adctl/wiki/QML-API-Reference
+- Howto use from C++: https://github.com/kafeg/adctl/wiki/Howto-C-plus-plus
+- Howto use from QML / Qt Quick: https://github.com/kafeg/adctl/wiki/Howto-QML-and-Qt-Quick

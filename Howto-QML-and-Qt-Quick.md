@@ -47,13 +47,11 @@
             console.log("onAdMobBannerShowed");
             adMobBannerPosition = Qt.point((appWindow.width - adCtl.adMobBannerWidth) * 0.5,
                                      (appWindow.height - adCtl.adMobBannerHeight * 1.5 - 200))
-            adCtl.showAdMobInterstitial();
         }
     
         //When all variables are setted, we can to initialize our code
         Component.onCompleted: {
             adCtl.init();
-            adCtl.showAdMobInterstitial();
             adCtl.signInGPGS();
         }
     }

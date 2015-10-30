@@ -68,5 +68,3 @@
         Component.onCompleted: { adCtl.sendGaAppView("MainWindow"); }
     }
 ```
-
-### Method list

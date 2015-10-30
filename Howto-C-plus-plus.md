@@ -10,6 +10,7 @@ QApplication::setApplicationName("Darkstories");
 QApplication::setApplicationVersion("1.1");
 AdCtl *adCtl = new AdCtl();
 adCtl->setAdMobBannerEnabled(true);
-...see example for setting variables in QML section and in adctl.h...
+adCtl->setAdMobId("some id");
+//...see example for setting variables in QML section and in API Refenece https://github.com/kafeg/adctl/wiki/API-Reference
 adCtl->init();
 ```

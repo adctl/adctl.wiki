@@ -24,13 +24,13 @@ Move your 'android' folder to $$PROJECT_ROOT/mobile/android (for example).
 
 As described at this https://github.com/yevgeniy-logachev/QtAdMob or https://raw.githubusercontent.com/yevgeniy-logachev/QtAdMob/master/AndroidManifest.png)
 ```
-After 'application' tag:
+At first string inside 'application' tag:
 <!--This meta-data tag is required to use Google Play Services.-->
         <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
 ```
 In main activity:
 ```
-<activity android:configChanges="..." android:name="ru.forsk.AdCtl.AdCtlActivity" android:label="..." android:screenOrientation="portrait" android:launchMode="singleTop">
+<activity android:configChanges="..." android:name=**"ru.forsk.AdCtl.AdCtlActivity"** android:label="..." android:screenOrientation="portrait" android:launchMode="singleTop">
 ```
 After first activity:
 ```

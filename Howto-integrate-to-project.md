@@ -30,7 +30,7 @@ At first string inside 'application' tag:
 ```
 In main activity:
 ```
-<activity android:configChanges="..." android:name=**"ru.forsk.AdCtl.AdCtlActivity"** android:label="..." android:screenOrientation="portrait" android:launchMode="singleTop">
+<activity android:configChanges="..." android:name="ru.forsk.AdCtl.AdCtlActivity" android:label="..." android:screenOrientation="portrait" android:launchMode="singleTop">
 ```
 After first activity:
 ```

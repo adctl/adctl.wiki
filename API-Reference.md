@@ -30,7 +30,7 @@ Method name | Desctiprion
 ------------|------------
 init() | Initialize library with setted init properties (e.g. IDs, positions, sizes and enable/disable switchers)
 showAdMobBanner() | Control method for runtime show AdMob banner. Note: You must check is AdMob banner alredy loaded before call this method
-hideAdMobBanner() | Control method for runtime hide AdMob banner
+hideAdMobBanner() | Control method for runtime hide AdMob banner. **Note: You must check is AdMob banner alredy loaded before call this method**
 showAdMobInterstitial() | Control method for runtime show AdMob interstitial. **Note: You must check is AdMob interstitial alredy loaded before call this method**
 showStartAdBanner() | Control method for runtime show StartAd banner
 hideStartAdBanner() | Control method for runtime hide StartAd banner

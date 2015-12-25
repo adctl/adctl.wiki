@@ -26,7 +26,9 @@
         gAnalyticsEnabled: true
     
         //set ids
+        //for test purposes: "ca-app-pub-3940256099942544/6300978111"
         bannerAdMobId: "YOUR_BANNER_ADMOB_UNIT_ID"
+        //for test purposes: "ca-app-pub-3940256099942544/1033173712"
         interstitialAdMobId: "YOUR_INTERSTITIAL_ADMOB_UNIT_ID"
         startAdId: "YOUR_STARTADMOBI_ID"
         gAnalyticsId: "YOUR_GANALYTICS_TRACKING_ID"

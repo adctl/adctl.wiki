@@ -32,6 +32,8 @@
         interstitialAdMobId: "YOUR_INTERSTITIAL_ADMOB_UNIT_ID"
         startAdId: "YOUR_STARTADMOBI_ID"
         gAnalyticsId: "YOUR_GANALYTICS_TRACKING_ID"
+        //see https://developers.google.com/admob/android/targeting
+        testDevices: "YOUR_TEST_DEVICE_ID"
     
         //Start positions for banners.
         adMobBannerPosition: Qt.point(0,-500)

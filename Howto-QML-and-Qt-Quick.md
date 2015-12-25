@@ -26,7 +26,8 @@
         gAnalyticsEnabled: true
     
         //set ids
-        adMobId: "YOUR_ADMOB_UNIT_ID"
+        bannerAdMobId: "YOUR_BANNER_ADMOB_UNIT_ID"
+        interstitialAdMobId: "YOUR_INTERSTITIAL_ADMOB_UNIT_ID"
         startAdId: "YOUR_STARTADMOBI_ID"
         gAnalyticsId: "YOUR_GANALYTICS_TRACKING_ID"
     

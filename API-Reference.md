@@ -21,6 +21,7 @@ bannerAdMobId | Write | Id for AdMob banner from your AdMob account
 interstitialAdMobId | Write | Id for AdMob interstitial from your AdMob account
 startAdId | Write | Id for StartAD.mobi banner from your account
 gAnalyticsId | Write | Id for Google Analytics from your account
+testDevices | Write | List of test devices Ids, see https://developers.google.com/admob/android/targeting
 gpgsSignedIn | Read | This property is NOTIFY you when user logged in or not
 
 You may use this properties from C++ or QML code. Also you may use methods from adctl.h for get or set property values.

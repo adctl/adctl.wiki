@@ -25,8 +25,9 @@ Move your 'android' folder to $$PROJECT_ROOT/mobile/android (for example).
 As described at this https://github.com/yevgeniy-logachev/QtAdMob or https://raw.githubusercontent.com/yevgeniy-logachev/QtAdMob/master/AndroidManifest.png)
 ```
 At first string inside 'application' tag:
-<!--This meta-data tag is required to use Google Play Services.-->
-        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+<!--This meta-data tag is required to use Google Play Services and AdMob.-->
+<meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+<meta-data android:name="com.google.android.gms.games.APP_ID" android:value="@string/app_id"/>
 ```
 In main activity:
 ```
@@ -46,6 +47,12 @@ Before < / manifest >:
         <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 ```
 That's all!
+
+**Note:** If you use Game Services, you must specify files:
+```
+android/res/values/gamehelper_strings.xml
+android/res/values/games-ids.xml
+```
 
 ### Howto using library
 By default all library features are disabled. You must enable features you want to use.

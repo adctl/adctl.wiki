@@ -17,8 +17,8 @@ adMobBannerRealX | Read | Real native position of AdMob banner - X axis
 AdMobBannerRealY | Read | Real native position of AdMob banner - Y axis
 startAdBannerRealX | Read | Real native position of StartAd.mobi banner - Y axis
 startAdBannerRealY | Read | Real native position of StartAd.mobi banner - Y axis
-bannerAdMobId | Write | Id for AdMob banner from your AdMob account
-interstitialAdMobId | Write | Id for AdMob interstitial from your AdMob account
+adMobBannerId | Write | Id for AdMob banner from your AdMob account
+adMobInterstitialId | Write | Id for AdMob interstitial from your AdMob account
 startAdId | Write | Id for StartAD.mobi banner from your account
 gAnalyticsId | Write | Id for Google Analytics from your account
 testDevices | Write | List of test devices Ids, see https://developers.google.com/admob/android/targeting

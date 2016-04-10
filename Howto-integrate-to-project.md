@@ -59,6 +59,7 @@ Gradle. Make sure that you have installed Google Repository, Google Play service
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
     compile 'com.google.android.gms:play-services-ads:+'
+    compile "com.android.support:support-v4:18.0.+"
 }
 ```
 

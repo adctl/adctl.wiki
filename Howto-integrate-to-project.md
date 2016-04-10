@@ -50,6 +50,22 @@ Before < / manifest >:
 ```
 That's all!
 
+### Gradle/And dependencies
+
+As  described here https://github.com/yevgeniy-logachev/QtAdMob add dependencies to your Gradle or Ant files.
+
+Gradle. Make sure that you have installed Google Repository, Google Play services and Android Support Repository in android sdk. Add dependencies in build.gradle:
+```
+dependencies {
+    compile fileTree(dir: 'libs', include: ['*.jar'])
+    compile 'com.google.android.gms:play-services-ads:+'
+}
+```
+
+Ant. Copy google-play-services_lib/ folders from android-sdk/extras/google/google_play_services/libproject/ directory to your AndroidManifest.xml location
+Create project.properties file if not exists in your AndroidManifest.xml location and add to end of it:
+android.library.reference.1=./google-play-services_lib/
+
 **Note:** If you use Game Services, you must specify files:
 ```
 android/res/values/gamehelper_strings.xml

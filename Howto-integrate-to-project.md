@@ -4,6 +4,8 @@
     - cd $$PROJECT_ROOT/mobile
     - git submodule add https://github.com/kafeg/adctl.git
     - git submodule update --init --recursive
+
+And manual add Play Games C++ SDK Version 2.1 from https://developers.google.com/games/services/downloads/sdks to adctl/3rd/gpg-cpp-sdk
 ```
 
 Move your 'android' folder to $$PROJECT_ROOT/mobile/android (for example).
